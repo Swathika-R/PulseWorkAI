@@ -1,0 +1,42 @@
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:18:26.706Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:20:39.014Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:22:21.792Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:28:40.307Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:28:42.617Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:28:44.955Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:28:47.644Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:28:49.389Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:28:54.108Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:28:57.382Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:01.197Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:06.105Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:11.216Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:13.752Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:17.014Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:21.599Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:28.461Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:34.139Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:40.573Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:42.820Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:46.932Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:29:48.049Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:33:12.361Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:33:43.365Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:34:37.115Z"}
+{"level":"info","message":"Server running on port 5000","timestamp":"2026-12-04T09:35:02.937Z"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":7,"statusCode":404,"time":"2026-12-07T06:57:56.218Z","timestamp":"2026-12-07T06:57:56.219Z","url":"/api/users/check"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":1,"statusCode":404,"time":"2026-12-07T06:58:25.972Z","timestamp":"2026-12-07T06:58:25.972Z","url":"/api/users/check"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":2,"statusCode":200,"time":"2026-12-07T07:02:20.555Z","timestamp":"2026-12-07T07:02:20.555Z","url":"/api/students"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":7,"statusCode":404,"time":"2026-12-07T07:09:20.718Z","timestamp":"2026-12-07T07:09:20.719Z","url":"/api/users/check"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":13,"statusCode":404,"time":"2026-12-07T07:10:18.461Z","timestamp":"2026-12-07T07:10:18.461Z","url":"/api/users/check"}
+{"level":"info","message":"API Activity","method":"POST","responseTime":4,"statusCode":200,"time":"2026-12-07T07:11:16.123Z","timestamp":"2026-12-07T07:11:16.123Z","url":"/api/users"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":5,"statusCode":404,"time":"2026-12-07T07:11:22.817Z","timestamp":"2026-12-07T07:11:22.817Z","url":"/api/users/check"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":1,"statusCode":404,"time":"2026-12-07T07:11:36.847Z","timestamp":"2026-12-07T07:11:36.847Z","url":"/api/users/check"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":2,"statusCode":200,"time":"2026-12-07T07:11:52.004Z","timestamp":"2026-12-07T07:11:52.004Z","url":"/api/users"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":7,"statusCode":404,"time":"2026-12-07T07:14:06.885Z","timestamp":"2026-12-07T07:14:06.885Z","url":"/api/users/check"}
+{"level":"info","message":"API Activity","method":"POST","responseTime":2,"statusCode":200,"time":"2026-12-07T07:14:19.306Z","timestamp":"2026-12-07T07:14:19.306Z","url":"/api/users"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":1,"statusCode":404,"time":"2026-12-07T07:14:43.331Z","timestamp":"2026-12-07T07:14:43.331Z","url":"/api/users/check"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":7,"statusCode":404,"time":"2026-12-07T07:17:34.231Z","timestamp":"2026-12-07T07:17:34.232Z","url":"/api/user/check"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":7,"statusCode":404,"time":"2026-12-07T07:19:13.478Z","timestamp":"2026-12-07T07:19:13.479Z","url":"/api/users/check"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":8,"statusCode":200,"time":"2026-12-07T07:21:17.975Z","timestamp":"2026-12-07T07:21:17.976Z","url":"/api/users/check"}
+{"level":"info","message":"API Activity","method":"GET","responseTime":7,"statusCode":200,"time":"2026-12-07T07:21:47.544Z","timestamp":"2026-12-07T07:21:47.544Z","url":"/api/users/check"}
